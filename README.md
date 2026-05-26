@@ -8,20 +8,21 @@ A pure AI system built to expose corporate marketing deceptions on retail food p
 - **Production Safety:** This design approach entirely mitigates conversational LLM drift and formatting inconsistencies, providing a type-safe data output structure ready for downstream applications.
 
 ## System Workflow
-[User Input: Product Name]
-│
-▼
-[FastAPI Endpoints / CLI Input]
-│
-▼
-[Raw HTTP Call to OpenAI API] ───► Enforced by Pydantic Schema (strict=True)
-│
-▼
-[Structured JSON Output Response]
-├── marketing_lie
-├── hidden_ingredients_translation
-└── pragmatic_verdict
 
+```text
+[User Input: Product Name] 
+       │
+       ▼
+[FastAPI Endpoints / CLI Input]
+       │
+       ▼
+[Raw HTTP Call to OpenAI API] ───► Enforced by Pydantic Schema (strict=True)
+       │
+       ▼
+[Structured JSON Output Response]
+ ├── marketing_lie
+ ├── hidden_ingredients_translation
+ └── pragmatic_verdict
 
 ## Installation & Execution
 
